@@ -1,26 +1,28 @@
-<h1 align="center">Hi, I'm Rick Lee 👋 </h1>
+# Hi, I'm Rick Lee 
 
-<p align="center">
-  🎓 Information & Computing Science @ XJTLU
-  <br>
-  💻 Java / Git & GitHub
-</p>
+Information & Computer Science @ XJTLU 
 
----
+## Projects
 
-## 🚀 Tech Stack
+**Movie Recommendation System**
 
-### Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
+- Java CLI + Java GUI
+- mostly trying to understand how to structure things properly
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+**Workbook Analysis Tool**
 
----
+- parsing Excel $\to$ structured output
+- built for competition use (still a bit hacky, but it works)
 
-<p align="center">
-  ✨ Stay curious. Keep building. ✨
-</p>
+## Currently
+
+- learning Machine Learning & practice
+
+## Notes
+
+> AI is fast, and sometimes surprisingly capable. 
+> it can help me do things I probably couldn't do on my own
+> but the results feel a bit like pulling from a gacha - not always predictable
+
+I still feel that if I truly understand and build it myself,
+the result would be more solid
